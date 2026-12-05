@@ -1,8 +1,8 @@
 **Submission Header:** Problem 4 – AI Voice Agent Safety & Invariant Verification
-**Candidate Name:** [Candidate Full Name]
-**Institution & Roll Identifier:** [College Name | Roll Number]
+**Candidate Name:** Talabattula Meher Manohar
+**Institution & Roll Identifier:** 23BCE9870
 **GitHub Repository Link:** https://github.com/Manohar-Talabattula/yubi
-**Target Commit Hash:** [Exact Commit SHA]
+**Target Commit Hash:** 0c103ee2ad0c60c918efdc3d1396eda80a605bfc
 
 ## 1. Problem Definition
 Autonomous financial voice agents (EMI reminders, collections, KYC, bond advisory) execute 100,000+ daily calls (~700k–1M+ turns). Naive LLM-as-a-judge auditing introduces prohibitive latency, cost, and non-determinism. Agents risk breaching RBI Fair Practices (calling hours, anti-coercion), TRAI DND/opt-out rules, DPDP/PCI-DSS PII rules, KYC gates, and term-sheet numerical parity. We must enforce hard safety invariants inline (pre-TTS) and across full multi-turn call streams with cryptographic auditability.
